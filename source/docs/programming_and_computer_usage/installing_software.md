@@ -181,6 +181,7 @@ Multiple online platforms exist, such as:
 - <https://www.jdoodle.com/compile-c-sharp-online/>
 - <https://dotnetfiddle.net/>
 - <https://www.w3schools.com/CS/trycs.php?filename=demo_helloworld>
+- <https://onlinecompiler.io/csharp-online-compiler>
 
 Note that none of them are endorsed by the school and that they can pose security and privacy challenges: never enter any sensitive information and do not rely on them too heavily.
 However, they can be a good support if you would like to test a short snippet of code but do not have access at the moment to a computer with an IDE installed.
